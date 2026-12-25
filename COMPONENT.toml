@@ -1,4 +1,17 @@
 [component]
-name="SigmaOS-text-editor"
-tier=1
-language="rust"
+name = "SigmaOS-text-editor"
+tier = 1
+stability = "scaffold"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Text editor component for SigmaOS — text editing surface with syntax awareness"
+upstream = []
+
+[contract]
+provides = ["sigmaos-text-editor"]
+depends_on = []
+
+[maturity]
+status = "Scaffold"
+test_evidence = "Inline unit tests in src/main.rs"
+next_milestone = "Real implementation"
