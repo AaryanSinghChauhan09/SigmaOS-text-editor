@@ -4,7 +4,7 @@ tier = 1
 stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "Text editor component for SigmaOS — text editing surface with syntax awareness"
+description = "Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic I/O"
 upstream = []
 
 [contract]

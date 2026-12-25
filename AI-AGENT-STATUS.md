@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-text-editor
-- **Description:** Text editor component for SigmaOS — text editing surface with syntax awareness
+- **Description:** Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic I/O
 - **Implementation:** Rust — 7 source file(s), ~1533 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1

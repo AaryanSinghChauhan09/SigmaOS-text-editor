@@ -1,6 +1,6 @@
 # SigmaOS-text-editor
 
-Text editor component for SigmaOS — text editing surface with syntax awareness
+Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic I/O
 
 ## Overview
 
