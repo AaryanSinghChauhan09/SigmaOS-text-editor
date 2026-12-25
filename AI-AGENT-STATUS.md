@@ -8,28 +8,28 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-text-editor
 - **Description:** Text editor component for SigmaOS — text editing surface with syntax awareness
-- **Implementation:** Rust — 1 source file(s), ~16 LOC + 1 shell script(s), ~76 LOC
-- **Language:** rust · **Maturity:** Scaffold
+- **Implementation:** Rust — 7 source file(s), ~1533 LOC + 1 shell script(s), ~76 LOC
+- **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: onboard component to fleet standard (manifest contract, license, status, interconnect) (2026-12-25)
-- **Working tree:** clean
+- **Last commit:** docs: correct wiki maturity status (2026-12-25)
+- **Working tree:** 11 uncommitted change(s)
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
+- **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** sigmaos-text-editor
 - **Depends on:** —
 
 ## What's next
 
-- **Declared maturity:** `Scaffold`
-- **Next milestone:** Real implementation
-- **Test evidence:** Inline unit tests in src/main.rs
-- Declared next milestone: Real implementation
-- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
+- **Declared maturity:** `Beta`
+- **Next milestone:** TUI/GTK frontend, syntax highlighting, regex search
+- **Test evidence:** 30 unit tests; cargo test green; e2e info/find/replace/comment/lines verified
+- Declared next milestone: TUI/GTK frontend, syntax highlighting, regex search
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development

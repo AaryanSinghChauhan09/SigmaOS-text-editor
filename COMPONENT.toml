@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-text-editor"
 tier = 1
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Text editor component for SigmaOS — text editing surface with syntax awareness"
@@ -12,6 +12,6 @@ provides = ["sigmaos-text-editor"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Inline unit tests in src/main.rs"
-next_milestone = "Real implementation"
+status = "Beta"
+test_evidence = "30 unit tests; cargo test green; e2e info/find/replace/comment/lines verified"
+next_milestone = "TUI/GTK frontend, syntax highlighting, regex search"

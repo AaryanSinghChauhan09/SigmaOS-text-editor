@@ -9,4 +9,5 @@ description = "Text editor component for SigmaOS — text editing surface with s
 name="sigmaos-text-editor"
 path="src/main.rs"
 [dependencies]
-serde={version="1.0",features=["derive"]}
+serde_json="1.0"
+thiserror="2"
