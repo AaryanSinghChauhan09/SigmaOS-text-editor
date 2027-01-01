@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic 
- Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic 
+ SigmaOS component: Text editing engine — line buffer, cursor, undo/redo, literal search/replace, language-aware comments, atomic 
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
