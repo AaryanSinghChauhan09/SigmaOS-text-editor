@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-text-editor — batch text operations on files.
 //!
 //! Commands: info | find | replace | comment | lines | stats
