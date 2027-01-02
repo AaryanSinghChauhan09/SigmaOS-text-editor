@@ -1,6 +1,7 @@
 ## SigmaOS-text-editor
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-text-editor — Development Plan
 - [text-editor_Wiki](text-editor_Wiki.md) — SigmaOS-text-editor Component Wiki
 
 ## Fleet
