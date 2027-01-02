@@ -1,0 +1,1 @@
+**SigmaOS-text-editor** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-text-editor/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
